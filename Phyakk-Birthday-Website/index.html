@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f4">
+  <title>For Phyakk ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home">for you adee <span>♡</span></a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Putar musik">
+      <span class="music-icon">♫</span><span id="musicLabel">Putar musik</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
+        <h1>Happy Birthday,<br><em>Phyakk</em> ♡</h1>
+        <p class="hero-text">Hari ini adalah tentang kamu, adee. Semoga halaman kecil ini bisa membuat harimu terasa sedikit lebih istimewa.</p>
+        <a class="primary-btn" href="#letter">Buka kejutanmu <span>♡</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="halo"></div>
+        <div class="hero-photo-frame">
+          <img src="images/foto-utama.jpg" alt="Foto kalian berdua" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder"><span>♡</span><small>Letakkan foto kalian<br>di images/foto-utama.jpg</small></div>
+        </div>
+        <span class="sticker sticker-one">to my favorite<br>person ♡</span>
+        <span class="sticker sticker-two">with love</span>
+      </div>
+      <a class="scroll-cue" href="#letter">SCROLL TO FEEL THE LOVE ↓</a>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-heading">
+        <p class="eyebrow">OPEN WHEN YOU'RE READY</p>
+        <h2>A letter, just for you</h2>
+        <p>Ada sesuatu yang ingin aku sampaikan.</p>
+      </div>
+      <button class="envelope-wrap" id="envelope" type="button" aria-label="Buka amplop surat">
+        <span class="envelope-hint">tap to open</span>
+        <span class="envelope">
+          <span class="envelope-back"></span>
+          <span class="letter-paper"><span>For Phyakk</span><small>with all my love ♡</small></span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal">♡</span>
+        </span>
+      </button>
+      <article class="letter-content" id="letterContent" aria-live="polite">
+        <p class="script">Dear adee,</p>
+        <p>Selamat ulang tahun, Phyakk. ♡</p>
+        <p>Terima kasih sudah hadir dan menjadi seseorang yang begitu berarti. Di hari spesialmu ini, aku berharap semoga hal-hal baik selalu menemukan jalan menuju kamu.</p>
+        <p>Semoga kamu selalu diberi kesehatan, hati yang tenang, langkah yang dimudahkan, dan keberanian untuk meraih semua impianmu. Jangan lupa bahagia, ya, adee.</p>
+        <p>Hari ini, besok, dan seterusnya, semoga kamu selalu punya banyak alasan untuk tersenyum.</p>
+        <p class="script signoff">With love, always ♡</p>
+      </article>
+    </section>
+
+    <section class="section countdown-section" id="countdown">
+      <div class="countdown-card">
+        <p class="eyebrow">A DAY WORTH CELEBRATING</p>
+        <h2>Counting the moments <em>for you</em></h2>
+        <p class="muted">Menuju hari ulang tahunmu berikutnya</p>
+        <div class="countdown" id="countdownTimer">
+          <div><strong id="days">000</strong><span>days</span></div>
+          <div><strong id="hours">00</strong><span>hours</span></div>
+          <div><strong id="minutes">00</strong><span>minutes</span></div>
+          <div><strong id="seconds">00</strong><span>seconds</span></div>
+        </div>
+        <p class="tiny-note">Sampai bertemu di Hari Spesialmu tahun depan ya</p>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow">LITTLE MOMENTS, BIG FEELINGS</p>
+        <h2>Our tiny gallery ♡</h2>
+        <p>Beberapa kenangan yang ingin selalu disimpan.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item tall">
+          <img src="images/foto-1.jpg" alt="Kenangan berdua 1" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="gallery-placeholder"><span>♡</span><small>foto-1.jpg</small></div>
+          <figcaption>one of my favorites</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="images/foto-2.jpg" alt="Kenangan berdua 2" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="gallery-placeholder"><span>✿</span><small>foto-2.jpg</small></div>
+          <figcaption>little happy moments</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="images/foto-3.jpg" alt="Kenangan berdua 3" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="gallery-placeholder"><span>♡</span><small>foto-3.jpg</small></div>
+          <figcaption>you make it special</figcaption>
+        </figure>
+      </div>
+      <p class="tiny-note">Aku pake fotomu yang sendiri aja yaa <b></b>. Masa momenmu malah banyak foto kita berdua.</p>
+    </section>
+
+    <section class="section cake-section" id="cake">
+      <div class="section-heading">
+        <p class="eyebrow">MAKE A WISH, ADEE</p>
+        <h2>A cake for you <em>♡</em></h2>
+        <p>Tekan tombolnya, lalu tiup lilinnya lewat layar—anggap saja begitu. Hehe!</p>
+      </div>
+      <div class="cake-stage">
+        <div class="cake">
+          <div class="candle" id="candle"><span class="flame"></span></div>
+          <div class="cake-top"></div>
+          <div class="cake-middle"><span class="icing-drip"></span></div>
+          <div class="cake-bottom"></div>
+          <div class="plate"></div>
+        </div>
+        <p class="wish-message" id="wishMessage">Make a wish, then blow out the candle ✨</p>
+        <button class="primary-btn" id="blowButton" type="button">Tiup lilinnya ♡</button>
+      </div>
+    </section>
+
+    <section class="final-section section">
+      <div class="final-heart">♡</div>
+      <p class="eyebrow">ONE LAST THING</p>
+      <h2>Keep smiling,<br><em>my favorite person.</em></h2>
+      <p>Selamat bertambah usia, adee.<br>Semoga dunia selalu baik kepadamu.</p>
+      <button class="text-btn" id="surpriseButton" type="button">Klik untuk satu kejutan lagi ✨</button>
+      <p class="final-surprise" id="finalSurprise">Kalau aku boleh minta satu hal, semoga kita punya lebih banyak cerita indah untuk dikenang. Aku akan selalu ada disini, Phyakk. ♡</p>
+      <span class="footer-note">made with ♡, especially for Phyakk</span>
+    </section>
+  </main>
+
+  <audio id="backgroundMusic" src="music/romantic.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
